@@ -1,0 +1,4 @@
+C:\Users\VO\source\repos\firsttask205\firsttask205\obj\Debug\net10.0\firsttask205.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VO\source\repos\firsttask205\firsttask205\obj\Debug\net10.0\firsttask205.AssemblyInfoInputs.cache
+C:\Users\VO\source\repos\firsttask205\firsttask205\obj\Debug\net10.0\firsttask205.AssemblyInfo.cs
+C:\Users\VO\source\repos\firsttask205\firsttask205\obj\Debug\net10.0\firsttask205.csproj.CoreCompileInputs.cache
